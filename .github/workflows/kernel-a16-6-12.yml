@@ -12,10 +12,12 @@ on:
         required: true
         type: choice
         options:
+          - KernelSU
+          - KernelSU-Next
           - SukiSU-Nova
           - BakaSU
           - FinaSU
-        default: FinaSU
+        default: KernelSU
       build_channel:
         description: "构建管理器通道"
         required: false
@@ -216,7 +218,7 @@ jobs:
             os_patch_level: "2026-12"
           - sub_level: "X"
             os_patch_level: "lts"
-            display_sub: "122"
+            display_sub: "123"
     uses: ./.github/workflows/build.yml
     secrets: inherit
     with:
